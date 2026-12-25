@@ -1,0 +1,33 @@
+     body{
+            background-color: rgb(204, 196, 196);
+        }
+        h1{
+            color: blue;
+            font-family: "press start 2p";
+        }
+        p{
+            color: rgb(226, 19, 19);
+            font-family: "consolas";
+            font-weight: bold;
+            font-size: 20px;
+            text-decoration: underline;
+            font-style: italic;
+        }
+      p{
+        border-style: solid;
+        border-radius: 5px;
+        border-color: blue;
+        border-width: 5px;
+        padding: 5px;
+      }
+      h1{
+        border-top-style: double;
+        border-bottom-style: double;
+        border-color: black;
+        border-left-style: double;
+        border-right-style: double;
+        border-right-width: 10px;
+        border-left-width: 10px;
+        padding: 5px;
+      }
+        
