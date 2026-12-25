@@ -1,4 +1,4 @@
-body{
+#page1{
   background-image:url(Taj-mahal.jpg) ;
   background-repeat: no-repeat;
   background-attachment: fixed;
@@ -12,7 +12,7 @@ body{
             background-repeat: no-repeat;
             background-attachment: fixed;
         }
-        p{
+        p1{
             color: rgb(226, 19, 19);
             font-family: "consolas";
             font-weight: bold;
@@ -20,7 +20,7 @@ body{
             text-decoration: underline;
             font-style: italic;
         }
-      p{
+      p1{
         border-style: solid;
         border-radius: 5px;
         border-color: gray;
@@ -36,9 +36,39 @@ body{
         border-left-width: 10px;
         padding: 5px;
       }
-      p{
+      p1{
             background:linear-gradient(skyblue, lightpink);
             background-repeat: no-repeat;
             background-attachment: fixed;
       }
+
+      #box1{
+        border: solid;
+        border-color: brown;
+        width: 250px;
+        height: 250px;
+        font-size:22px;
+        background: skyblue;
+        margin-left: auto;
+        margin-right: auto;
+      }
+      #box2{
+        border:solid;
+        border-color: brown;
+        width: 250px;
+        height:250px;
+        font-size: 22px;
+        background: pink;
+        margin-right: auto;
+        margin-left: auto;
+       margin-top:20px ;
+      }
         
+      .box{
+        border: solid;
+        width: 50px;
+        height: 50px;
+        font-size: 22px;
+        background: pink;
+        float: left;
+      }
