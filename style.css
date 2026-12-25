@@ -1,9 +1,16 @@
-     body{
-            background-color: rgb(204, 196, 196);
-        }
+body{
+  background-image:url(Taj-mahal.jpg) ;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-position: center;
+  background-size: cover;
+}
         h1{
             color: blue;
             font-family: "press start 2p";
+            background:linear-gradient(skyblue, lightpink);
+            background-repeat: no-repeat;
+            background-attachment: fixed;
         }
         p{
             color: rgb(226, 19, 19);
@@ -16,8 +23,7 @@
       p{
         border-style: solid;
         border-radius: 5px;
-        border-color: blue;
-        border-width: 5px;
+        border-color: gray;
         padding: 5px;
       }
       h1{
@@ -29,5 +35,10 @@
         border-right-width: 10px;
         border-left-width: 10px;
         padding: 5px;
+      }
+      p{
+            background:linear-gradient(skyblue, lightpink);
+            background-repeat: no-repeat;
+            background-attachment: fixed;
       }
         
