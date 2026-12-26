@@ -42,7 +42,7 @@
             background-attachment: fixed;
       }
 
-      #box1{
+      #boxdash{
         border: solid;
         border-color: brown;
         width: 250px;
@@ -52,7 +52,7 @@
         margin-left: auto;
         margin-right: auto;
       }
-      #box2{
+      #boxdash{
         border:solid;
         border-color: brown;
         width: 250px;
@@ -71,4 +71,50 @@
         font-size: 22px;
         background: pink;
         float: left;
+      }
+
+      #box1{
+        border: solid;
+        height: 150px;
+        width:150px;
+        background-color: aqua;
+        position: relative;
+        left: 15px;
+        bottom: 150px;
+      }
+
+      #box2{
+        border: solid;
+        height: 100px;
+        width: 100px;
+        background-color: palevioletred;
+        position: absolute;
+        top: 20px;
+        left: 20px;
+      }
+
+      a:link{
+        color: black;
+      }
+      a:visited{
+        color:aqua;
+      }
+      a:hover{
+        color: brown;
+      }
+      a:active{
+        color: yellow;
+      }
+
+      button:hover{
+        background-color: aqua;
+      }
+      button:active{
+        background-color: aquamarine;
+      }
+      li:nth-child(even){
+        background-color: lightblue;
+      }
+      li:nth-child(odd){
+        background-color: lightcoral;
       }
